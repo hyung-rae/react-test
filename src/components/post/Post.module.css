@@ -1,0 +1,19 @@
+.post {
+  padding: 20px 30px;
+  border: 1px solid gray;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.post:hover {
+  transform: translateY(-4%);
+}
+
+.author {
+  font-size: 1.3rem;
+  font-weight: bolder;
+}
+
+.content {
+}
