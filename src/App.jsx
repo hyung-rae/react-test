@@ -1,7 +1,6 @@
 import { useState } from "react"
 import "./App.css"
 import Header from "./components/header/Header"
-import Modal from "./components/modal/Modal"
 import PostList from "./components/post/PostList"
 
 function App() {
@@ -17,11 +16,12 @@ function App() {
 
   return (
     <div className="container">
-      {isOpenCreateModal && <Modal close={handleCloseModal} />}
+      <Header handleOpen={handleOpenModal} />
 
-      <Header openModal={handleOpenModal} />
-
-      <PostList />
+      <PostList
+        isOpenModal={isOpenCreateModal}
+        handleClose={handleCloseModal}
+      />
     </div>
   )
 }
